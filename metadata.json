@@ -1,0 +1,6 @@
+{
+  "name": "MedFlow HMS",
+  "description": "Hospital Management System with HL7/FHIR concepts, EHR, Queuing, Dashboards, and Billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
